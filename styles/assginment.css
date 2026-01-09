@@ -1,0 +1,55 @@
+/* body{
+    background-color: blanchedalmond;
+} */
+ 
+/* shared style */
+.font-inter{
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+/* main style */
+.nav{
+    background-color: #FFFFFF;
+    /* background-color: antiquewhite; */
+    margin: auto;
+    padding:  16px 120px;
+    box-sizing: border-box;
+    width: 85%;
+    max-width: 1360px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.logo h2{
+    font-size: 45px;
+    font-weight: bolder;
+}
+
+nav .menu{
+    display: flex;
+    list-style-type: none;
+    gap: 32px;
+}
+
+nav .menu a{
+    font-size: 16px;
+    color: #000000;
+    text-decoration: none;
+    align-items: center;
+}
+
+.btn{
+    text-decoration: none;
+    background-color: #30B868;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
